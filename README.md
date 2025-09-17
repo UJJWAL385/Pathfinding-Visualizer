@@ -1,70 +1,88 @@
-# Getting Started with Create React App
+🚀 Pathfinding Visualizer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive React application to visualize popular pathfinding algorithms in action.
+Built with React + Tailwind CSS, this project demonstrates how algorithms like DFS, BFS, Dijkstra, and A* work in finding the shortest path on a grid.
 
-## Available Scripts
+<!-- replace with your own screenshot later -->
 
-In the project directory, you can run:
+✨ Features
 
-### `npm start`
+🎯 Visualize multiple pathfinding algorithms:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Depth First Search (DFS)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Breadth First Search (BFS)
 
-### `npm test`
+Dijkstra’s Algorithm
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+A* Search
 
-### `npm run build`
+🧱 Add or remove walls manually to create obstacles.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+🌀 Auto-generate random mazes (coming soon).
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+⚡ Adjustable animation speed.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+📏 Displays shortest path length and visited nodes.
 
-### `npm run eject`
+🔄 Reset grid with one click.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+🛠️ Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+React – UI library
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Tailwind CSS – styling
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+JavaScript (ES6+) – algorithm implementation
 
-## Learn More
+HTML5 Canvas / DOM – grid rendering
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+📦 Installation & Running Locally
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Clone the repo and install dependencies:
 
-### Code Splitting
+git clone https://github.com/UJJWAL385/Pathfinding-Visualizer.git
+cd Pathfinding-Visualizer
+npm install
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+The app will run at http://localhost:3000
+.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+🎮 How to Use
 
-### Making a Progressive Web App
+Set a Start Node and End Node (already placed by default).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Draw walls by clicking/dragging on grid cells.
 
-### Advanced Configuration
+Select an algorithm from the options.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Click “Visualize” to see the algorithm in action.
 
-### Deployment
+Use Reset to clear paths or Clear Walls to remove obstacles.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+📚 Algorithms Implemented
 
-### `npm run build` fails to minify
+Depth First Search (DFS) – explores as far as possible along each branch.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Breadth First Search (BFS) – explores level by level (guarantees shortest path in unweighted grid).
+
+Dijkstra’s Algorithm – finds shortest paths in weighted graphs.
+
+A* – optimized version of Dijkstra with heuristics for speed.
+
+🚀 Future Improvements
+
+Maze generation (Recursive Division, Randomized Prim’s).
+
+Weighted grids (different terrain costs).
+
+Algorithm comparison (run two algorithms side by side).
+
+Step-by-step execution mode.
+
+📝 License
+
+This project is open-source and available under the MIT License
+.
